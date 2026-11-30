@@ -54,7 +54,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "husky": "^9.1.7",
     "nano-staged": "^1.0.2",
     "pkgroll": "^2.29.1",
